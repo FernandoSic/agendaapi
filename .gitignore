@@ -31,3 +31,7 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Railway ###
+.railway/
+railway.toml
